@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DoorBuster — Black Friday Deal Finder</title>
+  <meta name="description" content="Real Black Friday and Cyber Monday deals, checked by hand: price, usual price, store link and check time for every deal.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to deals</a>
+  <header class="topbar">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <span class="brand-name">DoorBuster</span>
+      <span class="brand-sub">Black Friday deal finder</span>
+    </a>
+    <nav class="topnav" aria-label="Main">
+      <a href="#/" data-nav="home">Deals</a>
+      <a href="#/watchlist" data-nav="watchlist">Watchlist <span class="nav-count" id="watch-count">0</span></a>
+      <a href="#/compare" data-nav="compare">Compare <span class="nav-count" id="compare-count">0</span></a>
+      <a href="#/about" data-nav="about">How we check</a>
+    </nav>
+  </header>
+
+  <main id="app" class="app"></main>
+
+  <footer class="footer">
+    <p>Prices were checked on <strong id="checked-at">27 Nov 2026</strong> and can change or sell out at any time.
+    The usual price is the retailer's comparison price at check time. Always confirm the live price at the store before you buy.</p>
+    <p class="footer-small">DoorBuster is an independent deal finder. Store names belong to their owners; links go to the stores' own product pages.</p>
+  </footer>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
